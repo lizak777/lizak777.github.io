@@ -3,13 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cristiano Ronaldo - CR7</title>
+    <title>Cristiano Ronaldo - Portfolio</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- menu -->
     <header id="start">
         <div class="kontener">
             <nav>
@@ -25,14 +24,13 @@
         </div>
     </header>
 
-    <!-- baner na górze strony -->
     <div class="baner">
         <div class="kontener">
             <div class="baner-tekst">
                 <p class="powitanie">Cześć, jestem</p>
                 <h1>Cristiano Ronaldo</h1>
-                <h2>Profesjonalny piłkarz</h2>
-                <p>Od ponad dwóch dekad gram na najwyższym poziomie. Na tej stronie zbieram moje najważniejsze sukcesy, atuty na boisku oraz kluby z mojej kariery.</p>
+                <h2>Zawodowy piłkarz</h2>
+                <p>Od ponad dwóch dekad występuję na najwyższym poziomie. Zebrałem tu główne trofea, cechy boiskowe oraz kluby i reprezentację.</p>
                 <div class="przyciski">
                     <a class="przycisk czerwony" href="#galeria">Zobacz galerię</a>
                     <a class="przycisk kontur" href="#kontakt">Kontakt</a>
@@ -46,7 +44,6 @@
         </div>
     </div>
 
-    <!-- biały pasek ze statystykami -->
     <div class="kontener">
         <div class="statystyki">
             <div class="stat">
@@ -55,60 +52,58 @@
             </div>
             <div class="stat">
                 <div class="stat-kolo">900+</div>
-                <div><b>Ponad 900 goli</b><span>Oficjalne trafienia</span></div>
+                <div><b>Ponad 900 goli</b><span>Oficjalne mecze</span></div>
             </div>
             <div class="stat">
                 <div class="stat-kolo">7</div>
-                <div><b>Numer 7</b><span>Słynny znak rozpoznawczy</span></div>
+                <div><b>Numer 7</b><span>Charakterystyczny numer</span></div>
             </div>
         </div>
     </div>
 
-    <!-- trofea -->
-    <section class="sekcja modele" id="trofea">
+    <section class="sekcja trofea" id="trofea">
         <div class="kontener">
-            <div class="modele-lewa">
+            <div class="trofea-lewa">
                 <p class="male-tytul">Osiągnięcia</p>
-                <h3>Najważniejsze trofea w karierze</h3>
-                <button type="button" class="strzalka" onclick="przewin(-1)">&larr;</button>
-                <button type="button" class="strzalka czerwona" onclick="przewin(1)">&rarr;</button>
+                <h3>Najważniejsze trofea</h3>
+                <button type="button" class="strzalka" onclick="przewinTrofea(-1)">&larr;</button>
+                <button type="button" class="strzalka czerwona" onclick="przewinTrofea(1)">&rarr;</button>
             </div>
-            <div class="karty" id="karty">
+            <div class="karty" id="karty-trofea">
                 <div class="karta">
                     <div class="karta-kolo" style="background-color: #d4af37;">ZP</div>
                     <h4>Złota Piłka</h4>
-                    <p>Pięciokrotny zdobywca nagrody dla najlepszego piłkarza świata.</p>
+                    <p>Pięciokrotny laureat nagrody dla najlepszego piłkarza świata.</p>
                 </div>
                 <div class="karta">
                     <div class="karta-kolo" style="background-color: #14213d;">LM</div>
                     <h4>Liga Mistrzów</h4>
-                    <p>Pięć triumfów w rozgrywkach UEFA Champions League.</p>
+                    <p>Pięć zwycięstw w rozgrywkach UEFA Champions League.</p>
                 </div>
                 <div class="karta">
                     <div class="karta-kolo" style="background-color: #c8102e;">EURO</div>
                     <h4>Mistrzostwo Europy</h4>
-                    <p>Złoty medal Euro 2016 wywalczony z reprezentacją Portugalii.</p>
+                    <p>Triumf na Euro 2016 z reprezentacją Portugalii.</p>
                 </div>
                 <div class="karta">
                     <div class="karta-kolo" style="background-color: #046a38;">LN</div>
                     <h4>Liga Narodów</h4>
-                    <p>Triumf w rozgrywkach UEFA Nations League z kadrą.</p>
+                    <p>Wygrana w rozgrywkach UEFA Nations League z kadrą.</p>
                 </div>
                 <div class="karta">
                     <div class="karta-kolo" style="background-color: #b45309;">ZB</div>
                     <h4>Złoty But</h4>
-                    <p>Czterokrotny najlepszy strzelec lig europejskich w sezonie.</p>
+                    <p>Cztery razy najlepszy strzelec lig europejskich w sezonie.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- umiejętności -->
     <section class="sekcja oceny" id="umiejetnosci">
         <div class="kontener">
             <div class="naglowek">
-                <p class="male-tytul">Dlaczego CR7</p>
-                <h3>Moje kluczowe atuty na boisku</h3>
+                <p class="male-tytul">Statystyki</p>
+                <h3>Kluczowe cechy na boisku</h3>
             </div>
             <div class="paski">
                 <div>
@@ -120,11 +115,11 @@
                     <div class="tlo-paska"><div class="pasek" style="width: 99%;"></div></div>
                 </div>
                 <div>
-                    <div class="opis"><span>Rzuty wolne i karne</span><span>92%</span></div>
+                    <div class="opis"><span>Stałe fragmenty gry</span><span>92%</span></div>
                     <div class="tlo-paska"><div class="pasek" style="width: 92%;"></div></div>
                 </div>
                 <div>
-                    <div class="opis"><span>Szybkość i przyspieszenie</span><span>90%</span></div>
+                    <div class="opis"><span>Szybkość</span><span>90%</span></div>
                     <div class="tlo-paska"><div class="pasek" style="width: 90%;"></div></div>
                 </div>
                 <div>
@@ -136,30 +131,29 @@
                     <div class="tlo-paska"><div class="pasek" style="width: 97%;"></div></div>
                 </div>
                 <div>
-                    <div class="opis"><span>Gra słabszą nogą</span><span>93%</span></div>
+                    <div class="opis"><span>Gra lewą nogą</span><span>93%</span></div>
                     <div class="tlo-paska"><div class="pasek" style="width: 93%;"></div></div>
                 </div>
                 <div>
-                    <div class="opis"><span>Mentalność zwycięzcy</span><span>99%</span></div>
+                    <div class="opis"><span>Mentalność</span><span>99%</span></div>
                     <div class="tlo-paska"><div class="pasek" style="width: 99%;"></div></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- galeria -->
     <section class="sekcja" id="galeria">
         <div class="kontener">
             <div class="naglowek">
-                <p class="male-tytul">Galeria</p>
-                <h3>Moje kluby i kadra</h3>
+                <p class="male-tytul">Portfolio</p>
+                <h3>Kluby i reprezentacja</h3>
                 <div class="zakladki">
-                    <button type="button" class="zakladka aktywna" onclick="filtruj('wszystkie', this)">Wszystkie</button>
-                    <button type="button" class="zakladka" onclick="filtruj('portugalia', this)">Portugalia</button>
-                    <button type="button" class="zakladka" onclick="filtruj('anglia', this)">Anglia</button>
-                    <button type="button" class="zakladka" onclick="filtruj('hiszpania', this)">Hiszpania</button>
-                    <button type="button" class="zakladka" onclick="filtruj('wlochy', this)">Włochy</button>
-                    <button type="button" class="zakladka" onclick="filtruj('arabia', this)">Arabia Saudyjska</button>
+                    <button type="button" class="zakladka aktywna" onclick="filtrujGalerie('wszystkie', this)">Wszystkie</button>
+                    <button type="button" class="zakladka" onclick="filtrujGalerie('portugalia', this)">Portugalia</button>
+                    <button type="button" class="zakladka" onclick="filtrujGalerie('anglia', this)">Anglia</button>
+                    <button type="button" class="zakladka" onclick="filtrujGalerie('hiszpania', this)">Hiszpania</button>
+                    <button type="button" class="zakladka" onclick="filtrujGalerie('wlochy', this)">Włochy</button>
+                    <button type="button" class="zakladka" onclick="filtrujGalerie('arabia', this)">Arabia Saudyjska</button>
                 </div>
             </div>
             <div class="galeria">
@@ -179,32 +173,33 @@
         </div>
     </section>
 
-    <!-- stopka -->
     <footer id="kontakt">
         <div class="kontener">
-            <h3>Napisz do mnie</h3>
-            <p>Śledzisz karierę CR7? Chętnie podzielę się kolejnymi projektami.</p>
+            <h3>Kontakt</h3>
+            <p>Masz pytania lub propozycję? Napisz wiadomość.</p>
             <a class="przycisk czerwony" href="mailto:kontakt@cristianoronaldo.pl">kontakt@cristianoronaldo.pl</a>
             <small>&copy; 2026 Cristiano Ronaldo</small>
         </div>
     </footer>
 
     <script>
-        function przewin(kierunek) {
-            const karty = document.getElementById("karty");
-            karty.scrollLeft += 220 * kierunek;
+        function przewinTrofea(kierunek) {
+            const pasek = document.getElementById("karty-trofea");
+            pasek.scrollLeft += 220 * kierunek;
         }
 
-        function filtruj(kategoria, przycisk) {
-            const przyciski = document.querySelectorAll(".zakladka");
-            przyciski.forEach(btn => btn.classList.remove("aktywna"));
-            przycisk.classList.add("aktywna");
+        function filtrujGalerie(kategoria, kliknietyPrzycisk) {
+            const zakladki = document.querySelectorAll(".zakladka");
+            for (const btn of zakladki) {
+                btn.classList.remove("aktywna");
+            }
+            kliknietyPrzycisk.classList.add("aktywna");
 
-            const kafelki = document.querySelectorAll(".kafelek");
-            kafelki.forEach(kafelek => {
-                const kat = kafelek.getAttribute("data-kategoria");
-                kafelek.style.display = (kategoria === "wszystkie" || kat === kategoria) ? "flex" : "none";
-            });
+            const elementy = document.querySelectorAll(".kafelek");
+            for (const el of elementy) {
+                const kat = el.dataset.kategoria;
+                el.style.display = (kategoria === "wszystkie" || kat === kategoria) ? "flex" : "none";
+            }
         }
     </script>
 </body>
