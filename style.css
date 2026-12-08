@@ -1,0 +1,477 @@
+/* ustawienia ogólne */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #14213d;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #14213d;
+}
+
+p {
+    color: #5f636b;
+}
+
+.kontener {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.sekcja {
+    padding: 80px 0;
+}
+
+.male-tytul {
+    color: #c8102e;
+    font-weight: 600;
+}
+
+.naglowek {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.naglowek h3 {
+    font-size: 26px;
+}
+
+/* menu */
+header {
+    background-color: #fdf2f4;
+    border-bottom: 1px solid #ead4d9;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 72px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo span {
+    color: #c8102e;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 28px;
+}
+
+nav ul li a {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+nav ul li a:hover,
+nav ul li a.aktywny {
+    color: #c8102e;
+}
+
+/* przyciski */
+.przycisk {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid #c8102e;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-right: 12px;
+}
+
+.czerwony {
+    background-color: #c8102e;
+    color: white;
+}
+
+.czerwony:hover {
+    background-color: #9e0b23;
+}
+
+.kontur {
+    color: #c8102e;
+}
+
+/* baner */
+.baner {
+    background-color: #fdf2f4;
+    padding: 56px 0 110px 0;
+}
+
+.baner .kontener {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.baner-tekst {
+    width: 50%;
+}
+
+.powitanie {
+    color: #c8102e;
+    font-weight: 600;
+}
+
+.baner-tekst h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 4px 0 10px 0;
+}
+
+.baner-tekst h2 {
+    font-size: 18px;
+    color: #5f636b;
+    margin-bottom: 12px;
+}
+
+.przyciski {
+    margin-top: 24px;
+}
+
+.zdjecie-box {
+    position: relative;
+    width: 380px;
+    height: 380px;
+}
+
+.kolo-czerwone {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: #c8102e;
+}
+
+.kolo-jasne {
+    position: absolute;
+    top: 0;
+    right: -20px;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background-color: rgba(212, 175, 55, 0.32);
+}
+
+.zdjecie {
+    position: absolute;
+    right: 25px;
+    bottom: 0;
+    width: 258px;
+    height: 350px;
+    border-radius: 20px;
+    border: 3px solid #d4af37;
+    background-color: #14213d;
+    background-image: url('avatar.gif');
+    background-size: cover;
+    background-position: center;
+}
+
+/* pasek ze statystykami */
+.statystyki {
+    position: relative;
+    margin-top: -52px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 32px;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 0 10px 40px rgba(20, 33, 61, 0.14);
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+}
+
+.stat-kolo {
+    width: 46px;
+    height: 46px;
+    margin-right: 12px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c8102e;
+    color: white;
+    font-weight: 700;
+}
+
+.stat b {
+    display: block;
+    line-height: 1.2;
+}
+
+.stat span {
+    font-size: 13px;
+    color: #c8102e;
+}
+
+/* trofea */
+.modele .kontener {
+    display: flex;
+    align-items: center;
+}
+
+.modele-lewa {
+    width: 35%;
+    padding-right: 20px;
+}
+
+.modele-lewa h3 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 6px 0 20px 0;
+}
+
+.strzalka {
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 50%;
+    background-color: #e0e0e3;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.strzalka.czerwona {
+    background-color: #c8102e;
+    color: white;
+}
+
+.karty {
+    display: flex;
+    width: 65%;
+    padding: 12px 4px 24px 4px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.karty::-webkit-scrollbar {
+    display: none;
+}
+
+.karta {
+    min-width: 200px;
+    margin-right: 20px;
+    padding: 26px 20px;
+    background-color: white;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 6px 24px rgba(20, 33, 61, 0.08);
+}
+
+.karta-kolo {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 14px auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.karta h4 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.karta p {
+    font-size: 13px;
+}
+
+/* umiejętności */
+.oceny {
+    background-color: #fdf2f4;
+}
+
+.paski {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 56px;
+}
+
+.opis {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.tlo-paska {
+    height: 5px;
+    border-radius: 5px;
+    background-color: #d1d5db;
+}
+
+.pasek {
+    height: 5px;
+    border-radius: 5px;
+    background-color: #c8102e;
+}
+
+/* galeria */
+.zakladki {
+    margin-top: 10px;
+}
+
+.zakladka {
+    margin: 0 9px;
+    border: none;
+    background: none;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.zakladka.aktywna {
+    color: #c8102e;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.kolumna {
+    display: flex;
+    flex-direction: column;
+}
+
+.kafelek {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 12px;
+    padding: 12px;
+    border-radius: 4px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    text-shadow: 0 1px 4px black;
+    background-size: cover;
+    background-position: center 15%;
+}
+
+.wysoki { height: 260px; }
+.sredni { height: 210px; }
+.niski { height: 160px; }
+
+/* tła kafelków (jak nie ma zdjęcia to widać kolor) */
+.k1 { background-color: #1e3a8a; background-image: url('real.jpg'); }
+.k2 { background-color: #8a0013; background-image: url('united.jpg'); }
+.k3 { background-color: #046a38; background-image: url('sporting.jpg'); }
+.k4 { background-color: #c8102e; background-image: url('portugalia.jpg'); }
+.k5 { background-color: #1f2937; background-image: url('juventus.jpg'); }
+.k6 { background-color: #d4af37; background-image: url('alnassr.jpg'); }
+
+/* stopka */
+footer {
+    padding: 56px 0 32px 0;
+    background-color: #14213d;
+    border-top: 4px solid #d4af37;
+    color: white;
+    text-align: center;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+footer small {
+    display: block;
+    margin-top: 32px;
+    color: #94a3b8;
+}
+
+/* telefony i małe ekrany */
+@media (max-width: 800px) {
+    .baner .kontener,
+    .modele .kontener {
+        flex-direction: column;
+    }
+
+    .baner-tekst,
+    .modele-lewa,
+    .karty {
+        width: 100%;
+    }
+
+    .zdjecie-box {
+        margin-top: 30px;
+    }
+
+    .statystyki {
+        flex-direction: column;
+        border-radius: 24px;
+        margin-top: -30px;
+    }
+
+    .stat {
+        margin-bottom: 12px;
+    }
+
+    .paski {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 8px 0;
+    }
+
+    nav ul li {
+        margin: 0 8px;
+    }
+}
