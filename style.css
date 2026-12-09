@@ -47,6 +47,7 @@ p {
     font-size: 26px;
 }
 
+/* menu */
 header {
     background-color: #fdf2f4;
     border-bottom: 1px solid #ead4d9;
@@ -63,8 +64,6 @@ nav {
 }
 
 .logo {
-    display: flex;
-    align-items: center;
     font-size: 24px;
     font-weight: 700;
 }
@@ -92,6 +91,7 @@ nav ul li a.aktywny {
     color: #c8102e;
 }
 
+/* przyciski */
 .przycisk {
     display: inline-block;
     padding: 10px 24px;
@@ -115,6 +115,7 @@ nav ul li a.aktywny {
     color: #c8102e;
 }
 
+/* sekcja startowa */
 .baner {
     background-color: #fdf2f4;
     padding: 56px 0 110px 0;
@@ -191,6 +192,7 @@ nav ul li a.aktywny {
     background-position: center;
 }
 
+/* pasek statystyk */
 .statystyki {
     position: relative;
     margin-top: -52px;
@@ -230,6 +232,7 @@ nav ul li a.aktywny {
     color: #c8102e;
 }
 
+/* trofea */
 .trofea .kontener {
     display: flex;
     align-items: center;
@@ -243,23 +246,7 @@ nav ul li a.aktywny {
 .trofea-lewa h3 {
     font-size: 24px;
     line-height: 1.3;
-    margin: 6px 0 20px 0;
-}
-
-.strzalka {
-    width: 36px;
-    height: 36px;
-    margin-right: 10px;
-    border: none;
-    border-radius: 50%;
-    background-color: #e0e0e3;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-.strzalka.czerwona {
-    background-color: #c8102e;
-    color: white;
+    margin-top: 6px;
 }
 
 .karty {
@@ -267,12 +254,6 @@ nav ul li a.aktywny {
     width: 65%;
     padding: 12px 4px 24px 4px;
     overflow-x: auto;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-}
-
-.karty::-webkit-scrollbar {
-    display: none;
 }
 
 .karta {
@@ -306,6 +287,7 @@ nav ul li a.aktywny {
     font-size: 13px;
 }
 
+/* umiejetnosci */
 .oceny {
     background-color: #fdf2f4;
 }
@@ -336,24 +318,7 @@ nav ul li a.aktywny {
     background-color: #c8102e;
 }
 
-.zakladki {
-    margin-top: 10px;
-}
-
-.zakladka {
-    margin: 0 9px;
-    border: none;
-    background: none;
-    font-family: 'Poppins', Arial, sans-serif;
-    font-size: 14px;
-    font-weight: 500;
-    cursor: pointer;
-}
-
-.zakladka.aktywna {
-    color: #c8102e;
-}
-
+/* galeria */
 .galeria {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -381,17 +346,49 @@ nav ul li a.aktywny {
     background-position: center 15%;
 }
 
-.wysoki { height: 260px; }
-.sredni { height: 210px; }
-.niski { height: 160px; }
+.wysoki {
+    height: 260px;
+}
 
-.k1 { background-color: #1e3a8a; background-image: url('real.jpg'); }
-.k2 { background-color: #8a0013; background-image: url('united.jpg'); }
-.k3 { background-color: #046a38; background-image: url('sporting.jpg'); }
-.k4 { background-color: #c8102e; background-image: url('portugalia.jpg'); }
-.k5 { background-color: #1f2937; background-image: url('juventus.jpg'); }
-.k6 { background-color: #d4af37; background-image: url('alnassr.jpg'); }
+.sredni {
+    height: 210px;
+}
 
+.niski {
+    height: 160px;
+}
+
+.k1 {
+    background-color: #1e3a8a;
+    background-image: url('real.jpg');
+}
+
+.k2 {
+    background-color: #8a0013;
+    background-image: url('united.jpg');
+}
+
+.k3 {
+    background-color: #046a38;
+    background-image: url('sporting.jpg');
+}
+
+.k4 {
+    background-color: #c8102e;
+    background-image: url('portugalia.jpg');
+}
+
+.k5 {
+    background-color: #1f2937;
+    background-image: url('juventus.jpg');
+}
+
+.k6 {
+    background-color: #d4af37;
+    background-image: url('alnassr.jpg');
+}
+
+/* stopka */
 footer {
     padding: 56px 0 32px 0;
     background-color: #14213d;
@@ -406,7 +403,7 @@ footer h3 {
 }
 
 footer p {
-    margin-bottom: 20px;
+    margin-bottom: 28px;
     color: #cbd5e1;
 }
 

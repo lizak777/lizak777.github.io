@@ -48,15 +48,24 @@
         <div class="statystyki">
             <div class="stat">
                 <div class="stat-kolo">5x</div>
-                <div><b>5 Złotych Piłek</b><span>Nagrody indywidualne</span></div>
+                <div>
+                    <b>5 Złotych Piłek</b>
+                    <span>Nagrody indywidualne</span>
+                </div>
             </div>
             <div class="stat">
                 <div class="stat-kolo">900+</div>
-                <div><b>Ponad 900 goli</b><span>Oficjalne mecze</span></div>
+                <div>
+                    <b>Ponad 900 goli</b>
+                    <span>Oficjalne mecze</span>
+                </div>
             </div>
             <div class="stat">
                 <div class="stat-kolo">7</div>
-                <div><b>Numer 7</b><span>Charakterystyczny numer</span></div>
+                <div>
+                    <b>Numer 7</b>
+                    <span>Charakterystyczny numer</span>
+                </div>
             </div>
         </div>
     </div>
@@ -66,8 +75,6 @@
             <div class="trofea-lewa">
                 <p class="male-tytul">Osiągnięcia</p>
                 <h3>Najważniejsze trofea</h3>
-                <button type="button" class="strzalka" onclick="przewinTrofea(-1)">&larr;</button>
-                <button type="button" class="strzalka czerwona" onclick="przewinTrofea(1)">&rarr;</button>
             </div>
             <div class="karty" id="karty-trofea">
                 <div class="karta">
@@ -147,27 +154,19 @@
             <div class="naglowek">
                 <p class="male-tytul">Portfolio</p>
                 <h3>Kluby i reprezentacja</h3>
-                <div class="zakladki">
-                    <button type="button" class="zakladka aktywna" onclick="filtrujGalerie('wszystkie', this)">Wszystkie</button>
-                    <button type="button" class="zakladka" onclick="filtrujGalerie('portugalia', this)">Portugalia</button>
-                    <button type="button" class="zakladka" onclick="filtrujGalerie('anglia', this)">Anglia</button>
-                    <button type="button" class="zakladka" onclick="filtrujGalerie('hiszpania', this)">Hiszpania</button>
-                    <button type="button" class="zakladka" onclick="filtrujGalerie('wlochy', this)">Włochy</button>
-                    <button type="button" class="zakladka" onclick="filtrujGalerie('arabia', this)">Arabia Saudyjska</button>
-                </div>
             </div>
             <div class="galeria">
                 <div class="kolumna">
-                    <div class="kafelek wysoki k1" data-kategoria="hiszpania">Real Madryt</div>
-                    <div class="kafelek niski k2" data-kategoria="anglia">Manchester United</div>
+                    <div class="kafelek wysoki k1">Real Madryt</div>
+                    <div class="kafelek sredni k2">Manchester United</div>
                 </div>
                 <div class="kolumna">
-                    <div class="kafelek sredni k3" data-kategoria="portugalia">Sporting CP</div>
-                    <div class="kafelek wysoki k4" data-kategoria="portugalia">Reprezentacja Portugalii</div>
+                    <div class="kafelek sredni k3">Sporting CP</div>
+                    <div class="kafelek wysoki k4">Reprezentacja Portugalii</div>
                 </div>
                 <div class="kolumna">
-                    <div class="kafelek sredni k5" data-kategoria="wlochy">Juventus FC</div>
-                    <div class="kafelek wysoki k6" data-kategoria="arabia">Al-Nassr FC</div>
+                    <div class="kafelek sredni k5">Juventus FC</div>
+                    <div class="kafelek wysoki k6">Al-Nassr FC</div>
                 </div>
             </div>
         </div>
@@ -182,25 +181,5 @@
         </div>
     </footer>
 
-    <script>
-        function przewinTrofea(kierunek) {
-            const pasek = document.getElementById("karty-trofea");
-            pasek.scrollLeft += 220 * kierunek;
-        }
-
-        function filtrujGalerie(kategoria, kliknietyPrzycisk) {
-            const zakladki = document.querySelectorAll(".zakladka");
-            for (const btn of zakladki) {
-                btn.classList.remove("aktywna");
-            }
-            kliknietyPrzycisk.classList.add("aktywna");
-
-            const elementy = document.querySelectorAll(".kafelek");
-            for (const el of elementy) {
-                const kat = el.dataset.kategoria;
-                el.style.display = (kategoria === "wszystkie" || kat === kategoria) ? "flex" : "none";
-            }
-        }
-    </script>
 </body>
 </html>
